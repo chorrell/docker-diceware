@@ -3,19 +3,6 @@
 A minimal Docker image wrapping [diceware](https://github.com/ulif/diceware)
 (pinned to `1.0.1`), based on `python:3.15.0b3-alpine`.
 
-## Project Layout
-
-```text
-.
-├── Dockerfile              # Python Alpine + pip-installed diceware
-├── docker-entrypoint.sh    # ENTRYPOINT script
-├── README.md
-├── .pre-commit-config.yaml
-└── .github/workflows/
-    ├── docker-publish.yml  # Build, test, push to Docker Hub + GHCR
-    └── shellcheck.yml      # Lints docker-entrypoint.sh
-```
-
 ## Build / Run Commands
 
 ```bash
